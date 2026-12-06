@@ -17,7 +17,7 @@ light/dark toggle).
 `task lint:fix` run markdownlint (config in `.markdownlint.json`).
 `task format` / `task format:check` run Prettier. Both are provided by the Flox
 env - CI uses the same checks pinned via `bun x` (`prettier@3.8.3`,
-`markdownlint-cli@0.48.0`). `AGENTS.md` and `CHANGELOG.md` are excluded
+`markdownlint-cli@0.50.1`). `AGENTS.md` and `CHANGELOG.md` are excluded
 from both (markdownlint additionally skips `CLAUDE.md`, Prettier additionally
 skips `public/` and the generated `.vitepress/types/adl.ts`).
 

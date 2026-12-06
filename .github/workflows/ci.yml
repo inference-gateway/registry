@@ -59,7 +59,7 @@ jobs:
         uses: oven-sh/setup-bun@v2.2.0
 
       - name: Run markdownlint
-        run: bun x markdownlint-cli@0.48.0 --ignore '**/node_modules/**' --ignore '**/.vitepress/cache/**' --ignore '**/.vitepress/dist/**' --ignore AGENTS.md --ignore CLAUDE.md --ignore CHANGELOG.md .
+        run: bun x markdownlint-cli@0.50.1 --ignore '**/node_modules/**' --ignore '**/.vitepress/cache/**' --ignore '**/.vitepress/dist/**' --ignore AGENTS.md --ignore CLAUDE.md --ignore CHANGELOG.md .
 
   codegen-fresh:
     name: ADL types up to date
